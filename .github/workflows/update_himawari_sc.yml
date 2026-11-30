@@ -2,6 +2,8 @@ name: Update Himawari-9 South China Cloud Map
 
 on:
   workflow_dispatch:
+  repository_dispatch:
+    types: [update-himawari]
 
 permissions:
   contents: write
