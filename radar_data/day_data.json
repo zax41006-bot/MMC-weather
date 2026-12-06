@@ -2,20 +2,14 @@
   "retention_hours": 24,
   "cleanup_interval_days": 1,
   "update_interval_minutes": 10,
-  "updated_at": "2026-12-06 14:41 (MST)",
+  "updated_at": "2026-12-06 14:51 (MST)",
   "latest": {
-    "timestamp": 1796539200,
-    "time_label": "2026-12-06 14:40 (MST)",
-    "file": "radar_20261206_1440.png",
-    "url": "radar_data/day/radar_20261206_1440.png"
+    "timestamp": 1796539800,
+    "time_label": "2026-12-06 14:50 (MST)",
+    "file": "radar_20261206_1450.png",
+    "url": "radar_data/day/radar_20261206_1450.png"
   },
   "records": [
-    {
-      "timestamp": 1796452800,
-      "time_label": "2026-12-05 14:40 (MST)",
-      "file": "radar_20261205_1440.png",
-      "url": "radar_data/day/radar_20261205_1440.png"
-    },
     {
       "timestamp": 1796453400,
       "time_label": "2026-12-05 14:50 (MST)",
@@ -867,6 +861,12 @@
       "time_label": "2026-12-06 14:40 (MST)",
       "file": "radar_20261206_1440.png",
       "url": "radar_data/day/radar_20261206_1440.png"
+    },
+    {
+      "timestamp": 1796539800,
+      "time_label": "2026-12-06 14:50 (MST)",
+      "file": "radar_20261206_1450.png",
+      "url": "radar_data/day/radar_20261206_1450.png"
     }
   ]
 }
